@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="15" result="Passed" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0,0765284">
+  <test-suite type="TestSuite" id="1000" name="CardboardXR" fullname="CardboardXR" runstate="Runnable" testcasecount="240" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.076528" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1017" name="CardboardXR.Demos.Hausinstallation.Tests.dll" fullname="C:/Users/Mert2/Desktop/3D_Hausinstalationapp_VR/Library/ScriptAssemblies/CardboardXR.Demos.Hausinstallation.Tests.dll" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.051311" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="15208" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1018" name="CardboardXR" fullname="CardboardXR" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.050749" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1019" name="Demos" fullname="CardboardXR.Demos" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.050426" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1020" name="Hausinstallation" fullname="CardboardXR.Demos.Hausinstallation" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.050115" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestSuite" id="1021" name="Tests" fullname="CardboardXR.Demos.Hausinstallation.Tests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.049812" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="TestFixture" id="1001" name="CircuitSolverTests" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.048773" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1014" name="Din18015_WallZonesAndOrthogonalCableRouting_WorkCorrectly" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.Din18015_WallZonesAndOrthogonalCableRouting_WorkCorrectly" methodname="Din18015_WallZonesAndOrthogonalCableRouting_WorkCorrectly" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="1519836341" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.016180" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1013" name="DinVdeColorRule_GreenYellowUsedAsSwitchedPhase_TriggersSafetyViolation" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.DinVdeColorRule_GreenYellowUsedAsSwitchedPhase_TriggersSafetyViolation" methodname="DinVdeColorRule_GreenYellowUsedAsSwitchedPhase_TriggersSafetyViolation" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="589771349" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.010246" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1016" name="Duspol_Measures230VWhenEnergized_AndZeroVoltWithContinuityWhenOff" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.Duspol_Measures230VWhenEnergized_AndZeroVoltWithContinuityWhenOff" methodname="Duspol_Measures230VWhenEnergized_AndZeroVoltWithContinuityWhenOff" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="2033169058" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.002742" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1005" name="EarthFault_LiveToPE_TripsRcd" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.EarthFault_LiveToPE_TripsRcd" methodname="EarthFault_LiveToPE_TripsRcd" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="1509591314" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.000349" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1003" name="Lesson1_SchukoMissingPE_FailsWithSafetyViolation" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.Lesson1_SchukoMissingPE_FailsWithSafetyViolation" methodname="Lesson1_SchukoMissingPE_FailsWithSafetyViolation" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="509342044" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.000464" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1002" name="Lesson1_SchukoWithWago_ValidWiringPasses" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.Lesson1_SchukoWithWago_ValidWiringPasses" methodname="Lesson1_SchukoWithWago_ValidWiringPasses" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="1471441522" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.000321" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1009" name="Lesson2_Ausschaltung_SwitchedNeutral_IsRejectedByDinVde" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.Lesson2_Ausschaltung_SwitchedNeutral_IsRejectedByDinVde" methodname="Lesson2_Ausschaltung_SwitchedNeutral_IsRejectedByDinVde" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="596449952" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.000394" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1008" name="Lesson2_Ausschaltung_ValidWiringPassesAll2States" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.Lesson2_Ausschaltung_ValidWiringPassesAll2States" methodname="Lesson2_Ausschaltung_ValidWiringPassesAll2States" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="219409432" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.000515" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1011" name="Lesson3_Wechselschaltung_MiswiredCommonAndCorrespondent_Fails" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.Lesson3_Wechselschaltung_MiswiredCommonAndCorrespondent_Fails" methodname="Lesson3_Wechselschaltung_MiswiredCommonAndCorrespondent_Fails" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="248721702" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.000785" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1010" name="Lesson3_Wechselschaltung_ValidWiringPassesAll4States" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.Lesson3_Wechselschaltung_ValidWiringPassesAll4States" methodname="Lesson3_Wechselschaltung_ValidWiringPassesAll4States" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="1264408215" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.000330" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1012" name="Lesson4_Kreuzschaltung_ValidWiringPassesAll8States" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.Lesson4_Kreuzschaltung_ValidWiringPassesAll8States" methodname="Lesson4_Kreuzschaltung_ValidWiringPassesAll8States" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="1318953247" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.000865" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1006" name="NeutralEarthFault_DownstreamOfRcd_TripsRcd" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.NeutralEarthFault_DownstreamOfRcd_TripsRcd" methodname="NeutralEarthFault_DownstreamOfRcd_TripsRcd" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="808134806" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.000271" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1004" name="ShortCircuit_LiveDirectlyToNeutral_TripsMainBreaker" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.ShortCircuit_LiveDirectlyToNeutral_TripsMainBreaker" methodname="ShortCircuit_LiveDirectlyToNeutral_TripsMainBreaker" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="417643079" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.000310" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1015" name="StripLength_TooShortBreaksContinuity_TooLongTriggersSafetyViolation" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.StripLength_TooShortBreaksContinuity_TooLongTriggersSafetyViolation" methodname="StripLength_TooShortBreaksContinuity_TooLongTriggersSafetyViolation" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="1387617787" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.000449" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1007" name="WagoOpenLever_BreaksContinuityAndEmitsWarning" fullname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests.WagoOpenLever_BreaksContinuityAndEmitsWarning" methodname="WagoOpenLever_BreaksContinuityAndEmitsWarning" classname="CardboardXR.Demos.Hausinstallation.Tests.CircuitSolverTests" runstate="Runnable" seed="2124923612" result="Passed" start-time="2026-12-07 18:37:05Z" end-time="2026-12-07 18:37:05Z" duration="0.000340" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[Saving results to: C:/Users/Mert2/AppData/LocalLow/brenpoly/CardboardXR\TestResults.xml
+]]></output>
+                </test-case>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

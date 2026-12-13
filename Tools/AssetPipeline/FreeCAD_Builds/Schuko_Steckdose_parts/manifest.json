@@ -1,0 +1,100 @@
+{
+  "asset_name": "Schuko_Steckdose",
+  "asset_type": "electrical",
+  "total_tris": 24196,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schuko_Steckdose.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schuko_Steckdose.step",
+  "parts": [
+    {
+      "name": "UP_Unterputzdose",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schuko_Steckdose_parts\\00_UP_Unterputzdose.obj",
+      "material": "plastic_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 316
+    },
+    {
+      "name": "Tragring_Stahl",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schuko_Steckdose_parts\\01_Tragring_Stahl.obj",
+      "material": "steel_galvanized",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 864
+    },
+    {
+      "name": "Innenklemmen",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schuko_Steckdose_parts\\02_Innenklemmen.obj",
+      "material": "brass",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 36
+    },
+    {
+      "name": "Cover_Rahmen",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schuko_Steckdose_parts\\03_Cover_Rahmen.obj",
+      "material": "plastic_white",
+      "pivot_group": "Cover_Rahmen",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 2714
+    },
+    {
+      "name": "Steckloecher_Innen",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schuko_Steckdose_parts\\04_Steckloecher_Innen.obj",
+      "material": "plastic_dark",
+      "pivot_group": "Cover_Rahmen",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 312
+    },
+    {
+      "name": "PE_Buegelfedern",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schuko_Steckdose_parts\\05_PE_Buegelfedern.obj",
+      "material": "brass",
+      "pivot_group": "Cover_Rahmen",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 19782
+    },
+    {
+      "name": "Zentralschraube",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schuko_Steckdose_parts\\06_Zentralschraube.obj",
+      "material": "steel_brushed",
+      "pivot_group": "Cover_Rahmen",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 172
+    }
+  ]
+}

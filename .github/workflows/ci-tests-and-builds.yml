@@ -1,0 +1,85 @@
+# Automatisierte CI-Pipeline für die Hausinstallation AR/VR Lernapp (Specs.md §5 Phase 6 & §6.2):
+# 1) Führt bei jedem Push/PR die reine C#-DIN-VDE-Testsuite (EditMode) aus
+# 2) Baut bei Release-Tags (v*.*.*) oder manuellem Start Android-CardboardXR-APK & Standalone-Quest-3-OpenXR-APK
+#    (iOS .ipa wird parallel über .github/workflows/ios-ipa.yml gebaut).
+name: Hausinstallation Tests & Multi-Target Builds
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v[0-9]+.[0-9]+.[0-9]+' ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  vde-editmode-tests:
+    name: DIN VDE EditMode Tests (Unity 6)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: game-ci/unity-test-runner@4423ee75828dff56037d1d1cfdac6b68e3a6ba00 # v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          unityVersion: 6000.6.12f1
+          testMode: EditMode
+          customParameters: -testFilter "CardboardXR.Demos.Hausinstallation.Tests"
+          artifactsPath: TestResults/CI
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: editmode-test-results
+          path: TestResults/CI
+
+  build-android-cardboard:
+    name: Build Android CardboardXR APK
+    needs: vde-editmode-tests
+    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: game-ci/unity-builder@4423ee75828dff56037d1d1cfdac6b68e3a6ba00 # v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          unityVersion: 6000.6.12f1
+          targetPlatform: Android
+          buildMethod: ProjectBootstrap.StereoBuilder.BuildAndroid
+          allowDirtyBuild: true
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: Hausinstallation-CardboardXR-Android-APK
+          path: Builds/Android/*.apk
+
+  build-quest3-openxr:
+    name: Build Standalone OpenXR APK (Meta Quest 3 / Pico)
+    needs: vde-editmode-tests
+    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: game-ci/unity-builder@4423ee75828dff56037d1d1cfdac6b68e3a6ba00 # v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          unityVersion: 6000.6.12f1
+          targetPlatform: Android
+          buildMethod: ProjectBootstrap.HausinstallationBuildTools.BuildStandaloneQuestOpenXR
+          allowDirtyBuild: true
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: Hausinstallation-Quest3-OpenXR-APK
+          path: Builds/QuestOpenXR/*.apk

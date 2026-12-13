@@ -1,0 +1,144 @@
+{
+  "plaster": {
+    "source": "Poly Haven",
+    "asset_id": "plaster_grey_04",
+    "license": "CC0 1.0 Public Domain",
+    "url": "https://polyhaven.com/a/plaster_grey_04",
+    "files": {
+      "color": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\plaster\\color.png",
+      "normal_gl": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\plaster\\normal_gl.png",
+      "roughness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\plaster\\roughness.png",
+      "ao": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\plaster\\ao.png"
+    }
+  },
+  "brick": {
+    "source": "Poly Haven",
+    "asset_id": "red_brick",
+    "license": "CC0 1.0 Public Domain",
+    "url": "https://polyhaven.com/a/red_brick",
+    "files": {
+      "color": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\brick\\color.png",
+      "normal_gl": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\brick\\normal_gl.png",
+      "roughness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\brick\\roughness.png",
+      "ao": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\brick\\ao.png"
+    }
+  },
+  "concrete_floor": {
+    "source": "Poly Haven",
+    "asset_id": "concrete_floor_02",
+    "license": "CC0 1.0 Public Domain",
+    "url": "https://polyhaven.com/a/concrete_floor_02",
+    "files": {
+      "color": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\concrete_floor\\color.png",
+      "normal_gl": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\concrete_floor\\normal_gl.png",
+      "roughness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\concrete_floor\\roughness.png",
+      "ao": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\concrete_floor\\ao.png"
+    }
+  },
+  "concrete_ceiling": {
+    "source": "Poly Haven",
+    "asset_id": "brushed_concrete",
+    "license": "CC0 1.0 Public Domain",
+    "url": "https://polyhaven.com/a/brushed_concrete",
+    "files": {
+      "color": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\concrete_ceiling\\color.png",
+      "normal_gl": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\concrete_ceiling\\normal_gl.png",
+      "roughness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\concrete_ceiling\\roughness.png",
+      "ao": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\concrete_ceiling\\ao.png"
+    }
+  },
+  "wood_beech": {
+    "source": "Poly Haven",
+    "asset_id": "ash_veneer",
+    "license": "CC0 1.0 Public Domain",
+    "url": "https://polyhaven.com/a/ash_veneer",
+    "files": {
+      "color": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\wood_beech\\color.png",
+      "normal_gl": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\wood_beech\\normal_gl.png",
+      "roughness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\wood_beech\\roughness.png",
+      "ao": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\wood_beech\\ao.png"
+    }
+  },
+  "wood_oak": {
+    "source": "Poly Haven",
+    "asset_id": "oak_veneer_01",
+    "license": "CC0 1.0 Public Domain",
+    "url": "https://polyhaven.com/a/oak_veneer_01",
+    "files": {
+      "color": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\wood_oak\\color.png",
+      "normal_gl": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\wood_oak\\normal_gl.png",
+      "roughness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\wood_oak\\roughness.png",
+      "ao": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\wood_oak\\ao.png"
+    }
+  },
+  "steel_brushed": {
+    "source": "ambientCG",
+    "asset_id": "Metal049A",
+    "license": "CC0 1.0 Public Domain",
+    "url": "https://ambientcg.com/view?id=Metal049A",
+    "files": {
+      "color": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\steel_brushed\\color.jpg",
+      "normal_gl": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\steel_brushed\\normal_gl.jpg",
+      "roughness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\steel_brushed\\roughness.jpg",
+      "metalness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\steel_brushed\\metalness.jpg"
+    }
+  },
+  "steel_galvanized": {
+    "source": "ambientCG",
+    "asset_id": "Metal055A",
+    "license": "CC0 1.0 Public Domain",
+    "url": "https://ambientcg.com/view?id=Metal055A",
+    "files": {
+      "color": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\steel_galvanized\\color.jpg",
+      "normal_gl": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\steel_galvanized\\normal_gl.jpg",
+      "roughness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\steel_galvanized\\roughness.jpg",
+      "metalness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\steel_galvanized\\metalness.jpg"
+    }
+  },
+  "copper": {
+    "source": "ambientCG",
+    "asset_id": "Metal035",
+    "license": "CC0 1.0 Public Domain",
+    "url": "https://ambientcg.com/view?id=Metal035",
+    "files": {
+      "color": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\copper\\color.jpg",
+      "normal_gl": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\copper\\normal_gl.jpg",
+      "roughness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\copper\\roughness.jpg",
+      "metalness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\copper\\metalness.jpg"
+    }
+  },
+  "brass": {
+    "source": "ambientCG",
+    "asset_id": "Metal047B",
+    "license": "CC0 1.0 Public Domain",
+    "url": "https://ambientcg.com/view?id=Metal047B",
+    "files": {
+      "color": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\brass\\color.jpg",
+      "normal_gl": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\brass\\normal_gl.jpg",
+      "roughness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\brass\\roughness.jpg",
+      "metalness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\brass\\metalness.jpg"
+    }
+  },
+  "rubber": {
+    "source": "ambientCG",
+    "asset_id": "Rubber004",
+    "license": "CC0 1.0 Public Domain",
+    "url": "https://ambientcg.com/view?id=Rubber004",
+    "files": {
+      "color": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\rubber\\color.jpg",
+      "normal_gl": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\rubber\\normal_gl.jpg",
+      "roughness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\rubber\\roughness.jpg"
+    }
+  },
+  "plastic": {
+    "source": "ambientCG",
+    "asset_id": "Plastic013A",
+    "license": "CC0 1.0 Public Domain",
+    "url": "https://ambientcg.com/view?id=Plastic013A",
+    "files": {
+      "color": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\plastic\\color.jpg",
+      "normal_gl": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\plastic\\normal_gl.jpg",
+      "roughness": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\CC0_Cache\\plastic\\roughness.jpg"
+    }
+  }
+}

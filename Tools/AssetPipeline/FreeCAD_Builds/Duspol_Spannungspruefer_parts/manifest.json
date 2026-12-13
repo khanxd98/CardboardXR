@@ -1,0 +1,122 @@
+{
+  "asset_name": "Duspol_Spannungspruefer",
+  "asset_type": "electrical",
+  "total_tris": 14078,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Duspol_Spannungspruefer.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Duspol_Spannungspruefer.step",
+  "parts": [
+    {
+      "name": "Duspol_Main_Rubber",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Duspol_Spannungspruefer_parts\\00_Duspol_Main_Rubber.obj",
+      "material": "rubber_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 3650
+    },
+    {
+      "name": "Duspol_Faceplate",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Duspol_Spannungspruefer_parts\\01_Duspol_Faceplate.obj",
+      "material": "plastic_yellow",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": {
+        "image": "Decal_Duspol_Faceplate.png",
+        "axis": "+Z",
+        "bounds": [
+          -0.0178,
+          0.0178,
+          -0.0575,
+          0.0695
+        ]
+      },
+      "tris": 44
+    },
+    {
+      "name": "Duspol_Sleeve_1",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Duspol_Spannungspruefer_parts\\02_Duspol_Sleeve_1.obj",
+      "material": "plastic_yellow",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 336
+    },
+    {
+      "name": "Duspol_Tip_1",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Duspol_Spannungspruefer_parts\\03_Duspol_Tip_1.obj",
+      "material": "steel_brushed",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 438
+    },
+    {
+      "name": "Duspol_Sec_Rubber",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Duspol_Spannungspruefer_parts\\04_Duspol_Sec_Rubber.obj",
+      "material": "rubber_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 2554
+    },
+    {
+      "name": "Duspol_Sec_Yellow",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Duspol_Spannungspruefer_parts\\05_Duspol_Sec_Yellow.obj",
+      "material": "plastic_yellow",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 1250
+    },
+    {
+      "name": "Duspol_Tip_2",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Duspol_Spannungspruefer_parts\\06_Duspol_Tip_2.obj",
+      "material": "steel_brushed",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 438
+    },
+    {
+      "name": "Duspol_Coil_Cable",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Duspol_Spannungspruefer_parts\\07_Duspol_Coil_Cable.obj",
+      "material": "rubber_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 5368
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "asset_name": "Wago_221_413",
+  "asset_type": "electrical",
+  "total_tris": 8432,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wago_221_413.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wago_221_413.step",
+  "parts": [
+    {
+      "name": "WAGO_Shell_Glass",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wago_221_413_parts\\00_WAGO_Shell_Glass.obj",
+      "material": "wago_polycarbonate",
+      "pivot_group": "WAGO_Shell_Glass",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": {
+        "image": "Decal_Wago221_Print.png",
+        "axis": "+Z",
+        "bounds": [
+          -0.009300000000000001,
+          0.009300000000000001,
+          -0.009300000000000001,
+          0.009300000000000001
+        ]
+      },
+      "tris": 1968
+    },
+    {
+      "name": "WAGO_Copper_Busbar",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wago_221_413_parts\\01_WAGO_Copper_Busbar.obj",
+      "material": "copper",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 476
+    },
+    {
+      "name": "WAGO_Steel_Springs",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wago_221_413_parts\\02_WAGO_Steel_Springs.obj",
+      "material": "steel_brushed",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 84
+    },
+    {
+      "name": "Lever_0",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wago_221_413_parts\\03_Lever_0.obj",
+      "material": "plastic_orange",
+      "pivot_group": "Lever_0",
+      "pivot_origin": [
+        -0.0056,
+        -0.0038,
+        0.0074
+      ],
+      "decal": null,
+      "tris": 1968
+    },
+    {
+      "name": "Lever_1",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wago_221_413_parts\\04_Lever_1.obj",
+      "material": "plastic_orange",
+      "pivot_group": "Lever_1",
+      "pivot_origin": [
+        0.0,
+        -0.0038,
+        0.0074
+      ],
+      "decal": null,
+      "tris": 1968
+    },
+    {
+      "name": "Lever_2",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wago_221_413_parts\\05_Lever_2.obj",
+      "material": "plastic_orange",
+      "pivot_group": "Lever_2",
+      "pivot_origin": [
+        0.0056,
+        -0.0038,
+        0.0074
+      ],
+      "decal": null,
+      "tris": 1968
+    }
+  ]
+}

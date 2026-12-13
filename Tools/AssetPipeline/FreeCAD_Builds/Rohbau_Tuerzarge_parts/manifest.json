@@ -1,0 +1,48 @@
+{
+  "asset_name": "Rohbau_Tuerzarge",
+  "asset_type": "rohbau_prop",
+  "total_tris": 6728,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Tuerzarge.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Tuerzarge.step",
+  "parts": [
+    {
+      "name": "Zarge_Holz",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Tuerzarge_parts\\00_Zarge_Holz.obj",
+      "material": "wood_oak",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 260
+    },
+    {
+      "name": "Tuerblatt_Holz",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Tuerzarge_parts\\01_Tuerblatt_Holz.obj",
+      "material": "wood_beech",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 156
+    },
+    {
+      "name": "Edelstahl_Beschlaege",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Tuerzarge_parts\\02_Edelstahl_Beschlaege.obj",
+      "material": "steel_brushed",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 6312
+    }
+  ]
+}

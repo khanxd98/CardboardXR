@@ -1,0 +1,96 @@
+{
+  "asset_name": "Rohbau_Kabeltrommel",
+  "asset_type": "rohbau_prop",
+  "total_tris": 31882,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Kabeltrommel.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Kabeltrommel.step",
+  "parts": [
+    {
+      "name": "Stahl_Buegel",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Kabeltrommel_parts\\00_Stahl_Buegel.obj",
+      "material": "steel_galvanized",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 8168
+    },
+    {
+      "name": "Tragegriff_Rot",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Kabeltrommel_parts\\01_Tragegriff_Rot.obj",
+      "material": "plastic_red",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 728
+    },
+    {
+      "name": "Gummifuesse",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Kabeltrommel_parts\\02_Gummifuesse.obj",
+      "material": "rubber_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 432
+    },
+    {
+      "name": "Trommel_Gehaeuse",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Kabeltrommel_parts\\03_Trommel_Gehaeuse.obj",
+      "material": "plastic_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": {
+        "image": "Decal_Kabeltrommel_Hub.png",
+        "axis": "+Y",
+        "bounds": [
+          -0.082,
+          0.082,
+          0.088,
+          0.252
+        ]
+      },
+      "tris": 4636
+    },
+    {
+      "name": "Aufgewickeltes_Kabel",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Kabeltrommel_parts\\04_Aufgewickeltes_Kabel.obj",
+      "material": "rubber_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 14914
+    },
+    {
+      "name": "Schuko_Klappdeckel",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Kabeltrommel_parts\\05_Schuko_Klappdeckel.obj",
+      "material": "plastic_red",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 3004
+    }
+  ]
+}

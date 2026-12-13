@@ -69,3 +69,16 @@ https://github.com/googlefonts/roboto (`src/hinted/`), and `MaterialIconsRound-R
 `.codepoints` list from https://github.com/google/material-design-icons (`font/`), unmodified. The
 SDF font assets beside them are generated from these. Copyright Google LLC. Licensed under the
 Apache License 2.0.
+
+## CC0 Photogrammetry PBR Textures (Poly Haven & ambientCG)
+
+Base PBR material scans used for the Hausinstallation VR Rohbau room and baked into the tool/component
+texture atlases under `Assets/_Project/Demos/Hausinstallation/Art/Textures/` are sourced under
+**CC0 1.0 Universal (Public Domain)** via `Tools/AssetPipeline/fetch_cc0_pbr_textures.py`:
+
+- **Poly Haven** (https://polyhaven.com, CC0 1.0): `plaster_grey_04` (mineral plaster),
+  `red_brick` (terracotta brickwork), `concrete_floor_02` (concrete screed floor),
+  `brushed_concrete` (raw concrete ceiling), `ash_veneer` & `oak_veneer_01` (beech/oak timber).
+- **ambientCG** (https://ambientcg.com, CC0 1.0): `Metal049A` (brushed steel),
+  `Metal055A` (galvanized/forged steel), `Metal035` (copper), `Metal047B` (brass/metal),
+  `Rubber004` (textured VDE elastomer rubber), `Plastic013A` (injection-molded thermoplastic).

@@ -1,0 +1,209 @@
+{
+  "asset_name": "MiniVerteilung_FI_LS",
+  "asset_type": "electrical",
+  "total_tris": 8450,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS.step",
+  "parts": [
+    {
+      "name": "Verteilung_Gehaeuse",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\00_Verteilung_Gehaeuse.obj",
+      "material": "plastic_grey",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 1980
+    },
+    {
+      "name": "Verteilung_Innen",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\01_Verteilung_Innen.obj",
+      "material": "plastic_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 12
+    },
+    {
+      "name": "DIN_TS35_Hutschiene",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\02_DIN_TS35_Hutschiene.obj",
+      "material": "steel_galvanized",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 144
+    },
+    {
+      "name": "FI_RCD_Koerper",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\03_FI_RCD_Koerper.obj",
+      "material": "plastic_white",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": {
+        "image": "Decal_MiniVerteilung_FI.png",
+        "axis": "+Z",
+        "bounds": [
+          -0.07,
+          -0.002,
+          -0.041,
+          0.049
+        ]
+      },
+      "tris": 1280
+    },
+    {
+      "name": "FI_Testtaste",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\04_FI_Testtaste.obj",
+      "material": "plastic_blue",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 44
+    },
+    {
+      "name": "FI_Flag",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\05_FI_Flag.obj",
+      "material": "plastic_green",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 12
+    },
+    {
+      "name": "FI_Kippschalter",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\06_FI_Kippschalter.obj",
+      "material": "plastic_blue",
+      "pivot_group": "FI_Kippschalter",
+      "pivot_origin": [
+        -0.036000000000000004,
+        0.004,
+        0.101
+      ],
+      "decal": null,
+      "tris": 876
+    },
+    {
+      "name": "LS_B16_Koerper",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\07_LS_B16_Koerper.obj",
+      "material": "plastic_white",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": {
+        "image": "Decal_MiniVerteilung_LS.png",
+        "axis": "+Z",
+        "bounds": [
+          0.02,
+          0.056,
+          -0.041,
+          0.049
+        ]
+      },
+      "tris": 662
+    },
+    {
+      "name": "LS_Flag",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\08_LS_Flag.obj",
+      "material": "plastic_green",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 12
+    },
+    {
+      "name": "LS_Kippschalter",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\09_LS_Kippschalter.obj",
+      "material": "plastic_dark",
+      "pivot_group": "LS_Kippschalter",
+      "pivot_origin": [
+        0.038,
+        0.004,
+        0.101
+      ],
+      "decal": null,
+      "tris": 876
+    },
+    {
+      "name": "Klemmschiene_PE",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\10_Klemmschiene_PE.obj",
+      "material": "plastic_green",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 44
+    },
+    {
+      "name": "Klemmschiene_N",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\11_Klemmschiene_N.obj",
+      "material": "plastic_blue",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 44
+    },
+    {
+      "name": "Klemmschiene_L",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\12_Klemmschiene_L.obj",
+      "material": "copper",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 44
+    },
+    {
+      "name": "Klemmschrauben_Messing",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\MiniVerteilung_FI_LS_parts\\13_Klemmschrauben_Messing.obj",
+      "material": "brass",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 2420
+    }
+  ]
+}

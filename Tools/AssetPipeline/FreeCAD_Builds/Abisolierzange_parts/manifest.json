@@ -1,0 +1,127 @@
+{
+  "asset_name": "Abisolierzange",
+  "asset_type": "electrical",
+  "total_tris": 9192,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abisolierzange.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abisolierzange.step",
+  "parts": [
+    {
+      "name": "Steel_Head_L",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abisolierzange_parts\\00_Steel_Head_L.obj",
+      "material": "steel_galvanized",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 112
+    },
+    {
+      "name": "Steel_Head_R",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abisolierzange_parts\\01_Steel_Head_R.obj",
+      "material": "steel_galvanized",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 112
+    },
+    {
+      "name": "Steel_Blades",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abisolierzange_parts\\02_Steel_Blades.obj",
+      "material": "steel_brushed",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 8376
+    },
+    {
+      "name": "StripStop_11mm",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abisolierzange_parts\\03_StripStop_11mm.obj",
+      "material": "plastic_orange",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": {
+        "image": "Decal_Abisolierzange_Ruler.png",
+        "axis": "+Z",
+        "bounds": [
+          0.002,
+          0.03,
+          0.05,
+          0.062
+        ]
+      },
+      "tris": 124
+    },
+    {
+      "name": "VDE_Grip_Red_L",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abisolierzange_parts\\04_VDE_Grip_Red_L.obj",
+      "material": "rubber_red",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": {
+        "image": "Decal_Abisolierzange_Grip.png",
+        "axis": "+Z",
+        "bounds": [
+          -0.033,
+          -0.007,
+          -0.116,
+          0.012
+        ]
+      },
+      "tris": 148
+    },
+    {
+      "name": "VDE_Grip_Red_R",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abisolierzange_parts\\05_VDE_Grip_Red_R.obj",
+      "material": "rubber_red",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": {
+        "image": "Decal_Abisolierzange_Grip.png",
+        "axis": "+Z",
+        "bounds": [
+          0.007,
+          0.033,
+          -0.116,
+          0.012
+        ]
+      },
+      "tris": 148
+    },
+    {
+      "name": "VDE_Grip_Yellow",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abisolierzange_parts\\06_VDE_Grip_Yellow.obj",
+      "material": "rubber_yellow",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 172
+    }
+  ]
+}

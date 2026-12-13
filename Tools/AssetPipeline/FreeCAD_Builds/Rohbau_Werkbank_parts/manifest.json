@@ -1,0 +1,87 @@
+{
+  "asset_name": "Rohbau_Werkbank",
+  "asset_type": "rohbau_prop",
+  "total_tris": 10020,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Werkbank.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Werkbank.step",
+  "parts": [
+    {
+      "name": "Werkbank_Buche",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Werkbank_parts\\00_Werkbank_Buche.obj",
+      "material": "wood_beech",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 88
+    },
+    {
+      "name": "Stahl_Gestell",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Werkbank_parts\\01_Stahl_Gestell.obj",
+      "material": "steel_galvanized",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 168
+    },
+    {
+      "name": "Stahl_Fuesse",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Werkbank_parts\\02_Stahl_Fuesse.obj",
+      "material": "rubber_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 432
+    },
+    {
+      "name": "Werkzeugkoffer_Rot",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Werkbank_parts\\03_Werkzeugkoffer_Rot.obj",
+      "material": "plastic_red",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 1304
+    },
+    {
+      "name": "Koffer_Verschluesse",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Werkbank_parts\\04_Koffer_Verschluesse.obj",
+      "material": "steel_brushed",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 36
+    },
+    {
+      "name": "NYM_Kabelring",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Werkbank_parts\\05_NYM_Kabelring.obj",
+      "material": "plastic_grey",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 7992
+    }
+  ]
+}

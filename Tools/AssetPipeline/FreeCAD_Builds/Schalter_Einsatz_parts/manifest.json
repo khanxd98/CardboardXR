@@ -1,0 +1,74 @@
+{
+  "asset_name": "Schalter_Einsatz",
+  "asset_type": "electrical",
+  "total_tris": 3364,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schalter_Einsatz.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schalter_Einsatz.step",
+  "parts": [
+    {
+      "name": "UP_Dose",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schalter_Einsatz_parts\\00_UP_Dose.obj",
+      "material": "plastic_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 360
+    },
+    {
+      "name": "Tragring_Stahl",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schalter_Einsatz_parts\\01_Tragring_Stahl.obj",
+      "material": "steel_galvanized",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 208
+    },
+    {
+      "name": "Klemmen_Messing",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schalter_Einsatz_parts\\02_Klemmen_Messing.obj",
+      "material": "brass",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 36
+    },
+    {
+      "name": "Cover_Rahmen",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schalter_Einsatz_parts\\03_Cover_Rahmen.obj",
+      "material": "plastic_white",
+      "pivot_group": "Cover_Rahmen",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 1344
+    },
+    {
+      "name": "Rocker_Wippe",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Schalter_Einsatz_parts\\04_Rocker_Wippe.obj",
+      "material": "plastic_white",
+      "pivot_group": "Rocker_Wippe",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0335
+      ],
+      "decal": null,
+      "tris": 1416
+    }
+  ]
+}

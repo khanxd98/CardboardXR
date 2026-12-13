@@ -1,0 +1,70 @@
+{
+  "asset_name": "Rohbau_Baustrahler",
+  "asset_type": "rohbau_prop",
+  "total_tris": 15836,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Baustrahler.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Baustrahler.step",
+  "parts": [
+    {
+      "name": "Strahler_Schwarz",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Baustrahler_parts\\00_Strahler_Schwarz.obj",
+      "material": "plastic_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 14664
+    },
+    {
+      "name": "Strahler_Gelb",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Baustrahler_parts\\01_Strahler_Gelb.obj",
+      "material": "plastic_yellow",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 1052
+    },
+    {
+      "name": "Teleskop_Stahl",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Baustrahler_parts\\02_Teleskop_Stahl.obj",
+      "material": "steel_brushed",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 108
+    },
+    {
+      "name": "Strahler_LED_Panel",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Rohbau_Baustrahler_parts\\03_Strahler_LED_Panel.obj",
+      "material": "led_emitter",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": {
+        "image": "Decal_Baustrahler_LED.png",
+        "axis": "+Y",
+        "bounds": [
+          -0.11,
+          0.11,
+          1.427,
+          1.569
+        ]
+      },
+      "tris": 12
+    }
+  ]
+}

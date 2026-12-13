@@ -1,0 +1,70 @@
+{
+  "asset_name": "Abzweigdose_UP_AP",
+  "asset_type": "electrical",
+  "total_tris": 8052,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abzweigdose_UP_AP.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abzweigdose_UP_AP.step",
+  "parts": [
+    {
+      "name": "Dose_Gehaeuse",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abzweigdose_UP_AP_parts\\00_Dose_Gehaeuse.obj",
+      "material": "plastic_grey",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 2376
+    },
+    {
+      "name": "Kabelmembranen_M20",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abzweigdose_UP_AP_parts\\01_Kabelmembranen_M20.obj",
+      "material": "rubber_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 4000
+    },
+    {
+      "name": "Cover_Deckel",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abzweigdose_UP_AP_parts\\02_Cover_Deckel.obj",
+      "material": "plastic_white",
+      "pivot_group": "Cover_Deckel",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": {
+        "image": "Decal_Abzweigdose_Lid.png",
+        "axis": "+Z",
+        "bounds": [
+          -0.0565,
+          0.0565,
+          -0.0565,
+          0.0565
+        ]
+      },
+      "tris": 1052
+    },
+    {
+      "name": "Deckel_Schrauben",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Abzweigdose_UP_AP_parts\\03_Deckel_Schrauben.obj",
+      "material": "steel_brushed",
+      "pivot_group": "Cover_Deckel",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 624
+    }
+  ]
+}

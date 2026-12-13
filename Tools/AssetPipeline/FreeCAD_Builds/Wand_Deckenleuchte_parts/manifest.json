@@ -1,0 +1,87 @@
+{
+  "asset_name": "Wand_Deckenleuchte",
+  "asset_type": "electrical",
+  "total_tris": 9304,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wand_Deckenleuchte.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wand_Deckenleuchte.step",
+  "parts": [
+    {
+      "name": "Dichtring",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wand_Deckenleuchte_parts\\00_Dichtring.obj",
+      "material": "rubber_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 144
+    },
+    {
+      "name": "Alu_Sockel",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wand_Deckenleuchte_parts\\01_Alu_Sockel.obj",
+      "material": "steel_brushed",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 1580
+    },
+    {
+      "name": "Porzellan_Fassung",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wand_Deckenleuchte_parts\\02_Porzellan_Fassung.obj",
+      "material": "porcelain_white",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 4256
+    },
+    {
+      "name": "E27_Messing",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wand_Deckenleuchte_parts\\03_E27_Messing.obj",
+      "material": "brass",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 140
+    },
+    {
+      "name": "Gluehfaden_Kern",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wand_Deckenleuchte_parts\\04_Gluehfaden_Kern.obj",
+      "material": "lamp_filament",
+      "pivot_group": "Gluehfaden_Kern",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 2140
+    },
+    {
+      "name": "Glaskuppel",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Wand_Deckenleuchte_parts\\05_Glaskuppel.obj",
+      "material": "lamp_glass",
+      "pivot_group": "Glaskuppel",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 1044
+    }
+  ]
+}

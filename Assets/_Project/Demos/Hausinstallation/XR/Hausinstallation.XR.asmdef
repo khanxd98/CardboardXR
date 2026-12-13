@@ -1,0 +1,39 @@
+{
+    "name": "Hausinstallation.XR",
+    "rootNamespace": "Hausinstallation.XR",
+    "references": [
+        "Hausinstallation.Simulation",
+        "CardboardXR.Demos",
+        "CardboardXR.Stereo",
+        "CardboardXR.Hands",
+        "CardboardXR.Interaction",
+        "Unity.XR.ARFoundation",
+        "Unity.XR.ARSubsystems",
+        "Unity.XR.ARKit",
+        "Unity.XR.Hands",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.CoreUtils",
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.arkit",
+            "expression": "6.0.0",
+            "define": "HAS_ARKIT_PLUGIN"
+        },
+        {
+            "name": "com.unity.xr.openxr",
+            "expression": "1.10.0",
+            "define": "HAS_OPENXR_PLUGIN"
+        }
+    ],
+    "noEngineReferences": false
+}

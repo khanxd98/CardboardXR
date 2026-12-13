@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="13" result="Passed" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-07 20:24:11Z" end-time="2026-12-07 20:24:14Z" duration="2,9229057">
+  <test-suite type="TestSuite" id="1024" name="CardboardXR" fullname="CardboardXR" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-07 20:24:11Z" end-time="2026-12-07 20:24:14Z" duration="2.922906" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1040" name="CardboardXR.Demos.Hausinstallation.PlayModeTests.dll" fullname="C:/Users/Mert2/Desktop/3D_Hausinstalationapp_VR/Library/ScriptAssemblies/CardboardXR.Demos.Hausinstallation.PlayModeTests.dll" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-07 20:24:11Z" end-time="2026-12-07 20:24:14Z" duration="2.913291" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="16868" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1041" name="CardboardXR" fullname="CardboardXR" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-07 20:24:11Z" end-time="2026-12-07 20:24:14Z" duration="2.912357" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1042" name="Demos" fullname="CardboardXR.Demos" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-07 20:24:11Z" end-time="2026-12-07 20:24:14Z" duration="2.911692" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1043" name="Hausinstallation" fullname="CardboardXR.Demos.Hausinstallation" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-07 20:24:11Z" end-time="2026-12-07 20:24:14Z" duration="2.911189" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestSuite" id="1044" name="PlayModeTests" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-07 20:24:11Z" end-time="2026-12-07 20:24:14Z" duration="2.910605" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="TestFixture" id="1025" name="HandsOnCaptureTests" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HandsOnCaptureTests" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HandsOnCaptureTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 20:24:11Z" end-time="2026-12-07 20:24:13Z" duration="2.214055" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1026" name="CaptureAllSixSpecsScreenshots_CurrentRevision" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HandsOnCaptureTests.CaptureAllSixSpecsScreenshots_CurrentRevision" methodname="CaptureAllSixSpecsScreenshots_CurrentRevision" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HandsOnCaptureTests" runstate="Runnable" seed="1583246426" result="Passed" start-time="2026-12-07 20:24:11Z" end-time="2026-12-07 20:24:13Z" duration="2.102749" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=False).
+[Hausinstallation] Standalone OpenXR bereit (BakedRohbau=True, Lightmaps=1, Mode=VirtualRohbauVR).
+[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Lektion gestartet: Kap. 3: Ausschaltung (1 Schalter -> 1 Leuchte)
+[Hausinstallation] VDE-Prüfung Ausschaltung: Passed=True Score=100% (3*) - Bestanden! Alle 2/2 Schaltzustände funktionieren fehlerfrei und DIN-VDE-konform.
+[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Lektion gestartet: Kap. 5: Kreuzschaltung (3 Schaltstellen)
+[Hausinstallation] Auto-Capture abgeschlossen: 6/6 Pflicht-Shots (+07 Close-Up) in C:\Users\Mert2\Desktop\3D_Hausinstalationapp_VR\TestResults\HandsOn\rev-06_2026-12-07_freecad_pbr_realism
+]]></output>
+                </test-case>
+                <test-case id="1027" name="Phase5_BakedRohbauAndOpenXRLocomotion_VerifyLightmapsProbesAndRoomToggle" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HandsOnCaptureTests.Phase5_BakedRohbauAndOpenXRLocomotion_VerifyLightmapsProbesAndRoomToggle" methodname="Phase5_BakedRohbauAndOpenXRLocomotion_VerifyLightmapsProbesAndRoomToggle" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HandsOnCaptureTests" runstate="Runnable" seed="762780451" result="Passed" start-time="2026-12-07 20:24:13Z" end-time="2026-12-07 20:24:13Z" duration="0.100546" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=False).
+[Hausinstallation] Standalone OpenXR bereit (BakedRohbau=True, Lightmaps=1, Mode=VirtualRohbauVR).
+]]></output>
+                </test-case>
+              </test-suite>
+              <test-suite type="TestFixture" id="1028" name="HausinstallationPlayModeTests" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-07 20:24:13Z" end-time="2026-12-07 20:24:14Z" duration="0.695212" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1036" name="ArLightEstimation_AppliesRoomColorTemperatureAndDirection" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests.ArLightEstimation_AppliesRoomColorTemperatureAndDirection" methodname="ArLightEstimation_AppliesRoomColorTemperatureAndDirection" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" runstate="Runnable" seed="654009365" result="Passed" start-time="2026-12-07 20:24:13Z" end-time="2026-12-07 20:24:13Z" duration="0.038261" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=True).
+]]></output>
+                </test-case>
+                <test-case id="1032" name="Ausschaltung_ClosedLoadCircuit_CreatesAnimatedCurrentPulses" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests.Ausschaltung_ClosedLoadCircuit_CreatesAnimatedCurrentPulses" methodname="Ausschaltung_ClosedLoadCircuit_CreatesAnimatedCurrentPulses" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" runstate="Runnable" seed="1569275346" result="Passed" start-time="2026-12-07 20:24:13Z" end-time="2026-12-07 20:24:13Z" duration="0.073458" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=True).
+[Hausinstallation] Lektion gestartet: Kap. 3: Ausschaltung (1 Schalter -> 1 Leuchte)
+]]></output>
+                </test-case>
+                <test-case id="1038" name="Campaign_SafetyTutorial_StepChecklistAndThreeStarScoringEndToEnd" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests.Campaign_SafetyTutorial_StepChecklistAndThreeStarScoringEndToEnd" methodname="Campaign_SafetyTutorial_StepChecklistAndThreeStarScoringEndToEnd" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" runstate="Runnable" seed="1317588431" result="Passed" start-time="2026-12-07 20:24:13Z" end-time="2026-12-07 20:24:13Z" duration="0.056668" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=True).
+[Hausinstallation] Lektion gestartet: Kap. 1: Sicherheits-Grundkurs (5 Regeln)
+[Hausinstallation] VDE-Prüfung SafetyBasicsTutorial: Passed=True Score=100% (3*) - Sicherheits-Grundkurs bestanden! 5 Sicherheitsregeln, Duspol-Pruefung und WAGO-221-Technik sitzen.
+]]></output>
+                </test-case>
+                <test-case id="1039" name="Campaign_ServiceTroubleshooting_DetectsPrewiredSwitchedNeutralAndAwardsStarsAfterRepair" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests.Campaign_ServiceTroubleshooting_DetectsPrewiredSwitchedNeutralAndAwardsStarsAfterRepair" methodname="Campaign_ServiceTroubleshooting_DetectsPrewiredSwitchedNeutralAndAwardsStarsAfterRepair" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" runstate="Runnable" seed="699379042" result="Passed" start-time="2026-12-07 20:24:13Z" end-time="2026-12-07 20:24:13Z" duration="0.069339" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=True).
+[Hausinstallation] Kundendienst-Fall geladen: Fall B: Lebensgefahr an der Fassung
+[Hausinstallation] VDE-Prüfung ServiceTroubleshooting: Passed=False Score=40% (0*) - DIN-VDE- oder Kurzschlussfehler in mindestens einer Schalterstellung erkannt!
+[Hausinstallation] VDE-Prüfung ServiceTroubleshooting: Passed=True Score=100% (3*) - Kundendienst-Auftrag geloest! Alle versteckten VDE-Fehler wurden normgerecht behoben.
+]]></output>
+                </test-case>
+                <test-case id="1034" name="DuspolAndStripLength_WorkEndToEndInWorkbench" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests.DuspolAndStripLength_WorkEndToEndInWorkbench" methodname="DuspolAndStripLength_WorkEndToEndInWorkbench" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" runstate="Runnable" seed="1700020015" result="Passed" start-time="2026-12-07 20:24:13Z" end-time="2026-12-07 20:24:14Z" duration="0.062247" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=True).
+]]></output>
+                </test-case>
+                <test-case id="1030" name="FiveSafetyRules_BlocksWiringAndWagoLeverWhenSupplyIsEnergized" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests.FiveSafetyRules_BlocksWiringAndWagoLeverWhenSupplyIsEnergized" methodname="FiveSafetyRules_BlocksWiringAndWagoLeverWhenSupplyIsEnergized" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" runstate="Runnable" seed="1954438609" result="Passed" start-time="2026-12-07 20:24:14Z" end-time="2026-12-07 20:24:14Z" duration="0.064124" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=True).
+]]></output>
+                </test-case>
+                <test-case id="1029" name="FullPipeline_SchukoLesson_WireViaWorkbenchAndVerifyPasses" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests.FullPipeline_SchukoLesson_WireViaWorkbenchAndVerifyPasses" methodname="FullPipeline_SchukoLesson_WireViaWorkbenchAndVerifyPasses" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" runstate="Runnable" seed="1926256171" result="Passed" start-time="2026-12-07 20:24:14Z" end-time="2026-12-07 20:24:14Z" duration="0.062177" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=True).
+[Hausinstallation] VDE-Prüfung SchukoSocketWago: Passed=True Score=94% (3*) - Bestanden! Schuko-Steckdose ist normgerecht nach DIN VDE (L, N, PE) verdrahtet.
+]]></output>
+                </test-case>
+                <test-case id="1037" name="LiDarOcclusionShader_IsSupported_AndHandLossFreezePreservesWorkbench" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests.LiDarOcclusionShader_IsSupported_AndHandLossFreezePreservesWorkbench" methodname="LiDarOcclusionShader_IsSupported_AndHandLossFreezePreservesWorkbench" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" runstate="Runnable" seed="149680556" result="Passed" start-time="2026-12-07 20:24:14Z" end-time="2026-12-07 20:24:14Z" duration="0.095795" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=True).
+[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform CardboardXRMobile (LiDAR=True).
+]]></output>
+                </test-case>
+                <test-case id="1031" name="ShortCircuitInPlayMode_TripsMainBreakerAndTriggersSparkVisual" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests.ShortCircuitInPlayMode_TripsMainBreakerAndTriggersSparkVisual" methodname="ShortCircuitInPlayMode_TripsMainBreakerAndTriggersSparkVisual" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" runstate="Runnable" seed="2080172627" result="Passed" start-time="2026-12-07 20:24:14Z" end-time="2026-12-07 20:24:14Z" duration="0.047122" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=True).
+]]></output>
+                </test-case>
+                <test-case id="1035" name="ThermalGovernor_StepsRenderScaleMsaaAndLiDarPolicyAcrossAll4States" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests.ThermalGovernor_StepsRenderScaleMsaaAndLiDarPolicyAcrossAll4States" methodname="ThermalGovernor_StepsRenderScaleMsaaAndLiDarPolicyAcrossAll4States" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" runstate="Runnable" seed="216267517" result="Passed" start-time="2026-12-07 20:24:14Z" end-time="2026-12-07 20:24:14Z" duration="0.059461" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=True).
+]]></output>
+                </test-case>
+                <test-case id="1033" name="XRayToggle_UpdatesOverlayAndStateCleanly" fullname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests.XRayToggle_UpdatesOverlayAndStateCleanly" methodname="XRayToggle_UpdatesOverlayAndStateCleanly" classname="CardboardXR.Demos.Hausinstallation.PlayModeTests.HausinstallationPlayModeTests" runstate="Runnable" seed="1833551319" result="Passed" start-time="2026-12-07 20:24:14Z" end-time="2026-12-07 20:24:14Z" duration="0.061533" asserts="0">
+                  <properties>
+                    <property name="_JOINTYPE" value="UnityCombinatorial" />
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                  <output><![CDATA[[Hausinstallation] Lektion gestartet: Kap. 2: Schuko-Steckdose & Abzweigdose
+[Hausinstallation] Bereit auf Plattform DesktopEditorSimulator (LiDAR=True).
+Saving results to: C:/Users/Mert2/AppData/LocalLow/brenpoly/CardboardXR\TestResults.xml
+]]></output>
+                </test-case>
+              </test-suite>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

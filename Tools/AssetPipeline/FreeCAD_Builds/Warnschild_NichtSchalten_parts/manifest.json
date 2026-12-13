@@ -1,0 +1,44 @@
+{
+  "asset_name": "Warnschild_NichtSchalten",
+  "asset_type": "electrical",
+  "total_tris": 3792,
+  "fcstd": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Warnschild_NichtSchalten.FCStd",
+  "step": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Warnschild_NichtSchalten.step",
+  "parts": [
+    {
+      "name": "Warnschild_Tafel",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Warnschild_NichtSchalten_parts\\00_Warnschild_Tafel.obj",
+      "material": "plastic_white",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": {
+        "image": "Decal_Warnschild_DIN4844.png",
+        "axis": "+Z",
+        "bounds": [
+          -0.059000000000000004,
+          0.059000000000000004,
+          -0.035,
+          0.035
+        ]
+      },
+      "tris": 1200
+    },
+    {
+      "name": "Aufhaengeschlaufe",
+      "obj_file": "C:\\Users\\Mert2\\Desktop\\3D_Hausinstalationapp_VR\\Tools\\AssetPipeline\\FreeCAD_Builds\\Warnschild_NichtSchalten_parts\\01_Aufhaengeschlaufe.obj",
+      "material": "plastic_dark",
+      "pivot_group": "Body_Static",
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "decal": null,
+      "tris": 2592
+    }
+  ]
+}

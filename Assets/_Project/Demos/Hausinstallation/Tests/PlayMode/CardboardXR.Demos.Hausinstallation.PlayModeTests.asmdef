@@ -1,0 +1,26 @@
+{
+    "name": "CardboardXR.Demos.Hausinstallation.PlayModeTests",
+    "rootNamespace": "CardboardXR.Demos.Hausinstallation.PlayModeTests",
+    "references": [
+        "UnityEngine.TestRunner",
+        "Hausinstallation.Simulation",
+        "Hausinstallation.XR",
+        "CardboardXR.Demos.Hausinstallation",
+        "CardboardXR.Hands",
+        "Unity.XR.ARFoundation",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
